@@ -9,3 +9,8 @@ Vení al desci day a aprender más de estos temas.
 El 12 y 13 de agosto en Palermo estaremos realizando nuestro evento gratuito sobre ciencia descentralizada,  habrá charlas y debates con científicos de experiencia. 
 
 Te dejamos más información en la descripción.
+
+
+Nota:
+Lo imoportante seria , el dia, el lugar, y contar un poco de que se trata.
+Esto es una sugerencia, puede poner su estilo.
